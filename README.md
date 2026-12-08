@@ -6,10 +6,12 @@ The **PPM** of the Ward-Beck XTM: quasi-peak programme meter ballistics, one fil
 
 | | |
 |---|---|
-| `web/` | the XTM side: `ballistics/ppm.ts` (the JavaScript PPM when the WASM is not loaded, and its coefficients) and `ballistics/ppm-standards.ts` (Type I DIN, Type II BBC, Nordic …), imported by the XTM's audio engine |
+| `web/` | the GUI: `faces/` (the PPM faces: DIN Type I, WBS / BBC Type II, Nordic, fast peak, McCurdy PGM and the alternate face), the standard picker (`settings/ppm-standard.ts`); and `ballistics/ppm.ts` (the JavaScript PPM when the WASM is not loaded, and its coefficients) and `ballistics/ppm-standards.ts` (Type I DIN, Type II BBC, Nordic …), imported by the XTM's audio engine |
 | `assembly/` | AssemblyScript, compiled with the rest of the meter DSP into one WebAssembly module (`public/meter-dsp.wasm`) by [XTM.WBSps.ca](https://github.com/WardBeckSystems/XTM.WBSps.ca) (`npm run build:wasm`), where this repo is mounted as `PPM.WBSps.ca/`. One function per file. |
 
 The engine's shared parts (buffers, sample rate, calibration, `processBlock`) stay in the XTM's `assembly/core/`.
+
+The meter housing, needle and chamber they sit in are the XTM's (`src/views/xtm/meter/`), shared by every face.
 
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
 Copyright (c) 2016 Tony Kuzub. All rights reserved.
