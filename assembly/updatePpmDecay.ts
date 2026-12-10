@@ -1,4 +1,4 @@
-/*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (1@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
+/*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 import { sampleRate } from "../../assembly/core/state";
 import { ppmType, ppmAttCoeff, ppmDecCoeff } from "./state";
 import { PPM_TYPE_I, PPM_TYPE_I_ATTACK_S, PPM_TYPE_I_TAU_DEC_S } from "./standards/typeI_DIN45406";
