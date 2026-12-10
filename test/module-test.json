@@ -1,0 +1,5 @@
+{
+  "views": [
+    {"view": "loudness", "page": {"#visualizerStage .xtm-meter-group": 2, "#visualizerStage .xt-scale": 2}}
+  ]
+}

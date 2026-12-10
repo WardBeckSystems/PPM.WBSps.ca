@@ -13,5 +13,7 @@ The engine's shared parts (buffers, sample rate, calibration, `processBlock`) st
 
 The meter housing, needle and chamber they sit in are the XTM's (`src/views/xtm/meter/`), shared by every face.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
 Copyright (c) 2016 Tony Kuzub. All rights reserved.
